@@ -2,14 +2,14 @@
    DESIGN TOKENS
    ============================================================ */
 :root {
-  --clr-bg:        #F5F0E8;
-  --clr-surface:   #EDE8DF;
-  --clr-ink:       #1A2033;
-  --clr-ink-muted: #5A5F6E;
-  --clr-accent:    #C0402A;
-  --clr-accent-dk: #A03320;
-  --clr-accent-lt: #E8A898;
-  --clr-rule:      #D8D2C6;
+  --clr-bg:        #FBFCFE;
+  --clr-surface:   #EAF1F8;
+  --clr-ink:       #12294A;
+  --clr-ink-muted: #4F6176;
+  --clr-accent:    #1C5CA8;
+  --clr-accent-dk: #164A85;
+  --clr-accent-lt: #A9C8E8;
+  --clr-rule:      #D2DEEA;
   --clr-white:     #FFFFFF;
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
